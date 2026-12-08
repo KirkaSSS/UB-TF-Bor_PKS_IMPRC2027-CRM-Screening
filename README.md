@@ -128,7 +128,7 @@ Rezultat dobija geopolitičku dimenziju kada se posmatra u sadašnjem poretku tr
 
 **Rat u Ukrajini** pokazao je kako se izvozna ograničenja, bilateralne zavisnosti i koncentracija proizvodnje u nekoliko zemalja pretvaraju u šokove u snabdevanju [1].
 
-**Kina** je od 2023. uvela izvozne dozvole za galijum i germanijum, a zatim i za grafit, antimon, volfram, telur i više retkih zemalja [2]. To je ista klasa „manjih” metala koja se ponavlja na Slici 3b.
+**Kina** je od 2023. uvela izvozne dozvole za galijum i germanijum, a zatim i za grafit, antimon, volfram, telur i više retkih zemalja [2]. Pogođeni su upravo antimon, volfram i retke zemlje, metali koji se često pojavljuju u domaćinima koje model ocenjuje kao najbolje (Slika 3b). Tako su pod kontrolom jedne države neki od metala na kojima počivaju najbolji kandidati iz ovog skrininga.
 
 **Srbija se nalazi na raskršću ovih sila:**
 
