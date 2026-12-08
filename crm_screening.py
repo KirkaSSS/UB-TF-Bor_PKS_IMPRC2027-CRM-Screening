@@ -78,7 +78,12 @@ def main(path):
     has = lambda e, k: any(x in REE for x in e) if k == "REE" else k in e
     print("share of confident weak entries containing element (%):")
     print({k: round(100 * w.els.apply(lambda e: has(e, k)).mean(), 1) for k in keys})
-    for f in ["LiScP2O7", "ScBO3", "Mg2SiO4"]:
+    print("share of ALL oxide entries containing P: %.1f%%" % (100 * ox.els.apply(lambda e: "P" in e).mean()))
+    free = w[w.cls != "minor-metal CRM"]
+    print("confident weak entries free of minor-metal CRMs:", len(free),
+          "| of which phosphates:", int(free.els.apply(lambda e: "P" in e).sum()))
+    print("  most frequent substituted cations:", free["central cation"].value_counts().head(3).to_dict())
+    for f in ["LiScP2O7", "ScBO3"]:
         r = ox[ox.Formula == f]
         print(f, r[["Predicted Dq/B", "Uncertainty"]].values.tolist())
 
