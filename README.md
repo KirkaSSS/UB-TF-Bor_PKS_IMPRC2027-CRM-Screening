@@ -141,7 +141,7 @@ Bakar, litijum i bor nalaze se na evropskoj listi kritičnih sirovina. Zato za z
 > [!WARNING]
 > **Upozorenje za buduće primene veštačke inteligencije**
 >
-> Uz veštačku inteligenciju, novi materijali se otkrivaju brže nego ikada. Ali dozvole, procena uticaja na životnu sredinu i poverenje ljudi ne mogu se ubrzati istom merom. Jadar nas je naučio da poslednju reč često nemaju ni geologija ni računar, već zajednica koja na toj zemlji živi.
+> Uz veštačku inteligenciju, novi materijali se otkrivaju brže nego ikada. Ali dozvole, procena uticaja na životnu sredinu i poverenje ljudi ne mogu se ubrzati istom merom.
 >
 > Model ne pita odakle dolaze sirovine od kojih je kandidat sastavljen; on te zavisnosti samo prenosi dalje. A kada radi u velikom obimu, greške umnožava jednako brzo kao i znanje. Zato pitanja snabdevanja, geopolitičke izloženosti i eksperimentalne provere moraju biti postavljena na samom početku, a ne onda kada je odluka već doneta.
 
