@@ -136,11 +136,14 @@ Rezultat dobija geopolitičku dimenziju kada se posmatra u sadašnjem poretku tr
 - Srbija je 2024. sa EU potpisala strateško partnerstvo o sirovinama, lancima vrednosti baterija i električnim vozilima [4];
 - ležište litijuma i borata Jadar, strateški projekat EU, prebačeno je u fazu održavanja [5], nakon što su dozvole poništene usred masovnih protesta 2022. [6].
 
-Bakar, litijum i bor su svi na listi kritičnih sirovina EU. Za zemlju u ovakvom položaju dizajn materijala koji vodi računa o kritičnim sirovinama nije apstrakcija. Svaki funkcionalni materijal koji izbegava „manji” metal smanjuje izloženost tuđim izvoznim kontrolama, a svaki koji od njega zavisi povećava je.
+Bakar, litijum i bor nalaze se na evropskoj listi kritičnih sirovina. Zato za zemlju u položaju Srbije nije svejedno od čega će se praviti materijali budućnosti. Svaki materijal kome nije potreban redak metal oslobađa nas dela tuđih izvoznih odluka; svaki koji od takvog metala zavisi, vezuje nas za njih.
 
 > [!WARNING]
-> **Upozorenje za buduće primene AI.**
-> Veštačka inteligencija je ubrzala otkrivanje materijala za red veličine, ali izdavanje dozvola, procena uticaja na životnu sredinu i društvena saglasnost ne ubrzavaju se s njom. Jadar pokazuje da presudno ograničenje može biti društvena prihvatljivost, a ne geologija ni proračun. Kandidati koje rangira AI nasleđuju zavisnosti od sirovina od kojih su napravljeni, a u velikom obimu šire greške jednako brzo kao i saznanja. Rizik snabdevanja, geopolitička izloženost i eksperimentalna provera zato moraju biti ograničenja dizajna od prve iteracije.
+> **Upozorenje za buduće primene veštačke inteligencije**
+>
+> Veštačka inteligencija je ubrzala otkrivanje novih materijala za čitav red veličine. Ali dozvole, procena uticaja na životnu sredinu i poverenje ljudi ne mogu se ubrzati istom merom. Jadar nas je naučio da poslednju reč često nemaju ni geologija ni računar, već zajednica koja na toj zemlji živi.
+>
+> Model ne pita odakle dolaze sirovine od kojih je kandidat sastavljen; on te zavisnosti samo prenosi dalje. A kada radi u velikom obimu, greške umnožava jednako brzo kao i znanje. Zato pitanja snabdevanja, geopolitičke izloženosti i eksperimentalne provere moraju biti postavljena na samom početku, a ne onda kada je odluka već doneta.
 
 <sub>[1] OECD (2022), *The supply of critical raw materials endangered by Russia’s war on Ukraine*, [doi:10.1787/e01ac7be-en](https://doi.org/10.1787/e01ac7be-en) · [2] Global Trade Alert (2025), [*A short history of Chinese export controls on critical raw materials*](https://globaltradealert.org/blog/a-short-history-of-chinese-export-controls-on-critical-raw-materials) · [3] IOC 2027, Tehnički fakultet u Boru, [*Serbia Zijin Copper Doo*](https://ioc.tfbor.bg.ac.rs/?p=2290) · [4] Evropska komisija (2024), [*EU and Serbia sign strategic partnership on sustainable raw materials, battery value chains and electric vehicles*](https://enlargement.ec.europa.eu/news/eu-and-serbia-sign-strategic-partnership-sustainable-raw-materials-battery-value-chains-and-electric-2024-07-19_en) · [5] Rio Tinto, [*Jadar project*](https://www.riotinto.com/en/operations/projects/jadar) · [6] Reuters (2025), [*Rio Tinto revising cost of Serbia lithium project*](https://www.mining.com/web/rio-tinto-revising-cost-of-serbia-lithium-project/)</sub>
 
