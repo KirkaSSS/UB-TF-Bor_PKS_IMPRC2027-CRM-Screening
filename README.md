@@ -136,7 +136,7 @@ Rezultat dobija geopolitičku dimenziju kada se posmatra u sadašnjem poretku tr
 - Srbija je 2024. sa EU potpisala strateško partnerstvo o sirovinama, lancima vrednosti baterija i električnim vozilima [4];
 - ležište litijuma i borata Jadar, strateški projekat EU, prebačeno je u fazu održavanja [5], nakon što su dozvole poništene usred masovnih protesta 2022. [6].
 
-Bakar, litijum i bor nalaze se na evropskoj listi kritičnih sirovina. Zato za zemlju u položaju Srbije nije svejedno od čega će se praviti materijali budućnosti. Svaki materijal napravljen bez kritičnih metala oslobađa nas pritiska tuđih izvoznih politika i vraća nam deo kontrole nad sopstvenim razvojem; svaki koji od njih zavisi, vezuje nas za tuđe odluke.
+Bakar, litijum i bor nalaze se na evropskoj listi kritičnih sirovina. Za Srbiju to nije tehničko pitanje, već pitanje ekonomske stabilnosti i dugoročnog razvoja: mora da vodi računa ne samo o tome šta proizvodi, već i od čega proizvodi. Svaki materijal napravljen bez kritičnih metala oslobađa nas pritiska tuđih izvoznih politika i vraća nam deo kontrole nad sopstvenim razvojem; svaki koji od njih zavisi, vezuje nas za tuđe odluke.
 
 > [!WARNING]
 > **Upozorenje za buduće primene veštačke inteligencije**
