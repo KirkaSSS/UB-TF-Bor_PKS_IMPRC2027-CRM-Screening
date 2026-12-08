@@ -122,6 +122,30 @@ Izbori koji nisu preuzeti iz izvora označeni su u kodu sa `CHOICE`.
 
 ---
 
+## Šta ovo znači za Srbiju
+
+Rezultat dobija geopolitičku dimenziju kada se posmatra u sadašnjem poretku tržišta sirovina.
+
+**Rat u Ukrajini** pokazao je kako se izvozna ograničenja, bilateralne zavisnosti i koncentracija proizvodnje u nekoliko zemalja pretvaraju u šokove u snabdevanju [1].
+
+**Kina** je od 2023. uvela izvozne dozvole za galijum i germanijum, a zatim i za grafit, antimon, volfram, telur i više retkih zemalja [2]. To je ista klasa „manjih” metala koja se ponavlja na Slici 3b.
+
+**Srbija se nalazi na raskršću ovih sila:**
+
+- kompleks bakra u Boru je od 2018. u 63 % vlasništvu kineske kompanije Zijin Mining [3];
+- Srbija je 2024. sa EU potpisala strateško partnerstvo o sirovinama, lancima vrednosti baterija i električnim vozilima [4];
+- ležište litijuma i borata Jadar, strateški projekat EU, prebačeno je u fazu održavanja [5], nakon što su dozvole poništene usred masovnih protesta 2022. [6].
+
+Bakar, litijum i bor su svi na listi kritičnih sirovina EU. Za zemlju u ovakvom položaju dizajn materijala koji vodi računa o kritičnim sirovinama nije apstrakcija. Svaki funkcionalni materijal koji izbegava „manji” metal smanjuje izloženost tuđim izvoznim kontrolama, a svaki koji od njega zavisi povećava je.
+
+> [!WARNING]
+> **Upozorenje za buduće primene AI.**
+> Veštačka inteligencija je ubrzala otkrivanje materijala za red veličine, ali izdavanje dozvola, procena uticaja na životnu sredinu i društvena saglasnost ne ubrzavaju se s njom. Jadar pokazuje da presudno ograničenje može biti društvena prihvatljivost, a ne geologija ni proračun. Kandidati koje rangira AI nasleđuju zavisnosti od sirovina od kojih su napravljeni, a u velikom obimu šire greške jednako brzo kao i saznanja. Rizik snabdevanja, geopolitička izloženost i eksperimentalna provera zato moraju biti ograničenja dizajna od prve iteracije.
+
+<sub>[1] OECD (2022), *The supply of critical raw materials endangered by Russia’s war on Ukraine*, [doi:10.1787/e01ac7be-en](https://doi.org/10.1787/e01ac7be-en) · [2] Global Trade Alert (2025), [*A short history of Chinese export controls on critical raw materials*](https://globaltradealert.org/blog/a-short-history-of-chinese-export-controls-on-critical-raw-materials) · [3] IOC 2027, Tehnički fakultet u Boru, [*Serbia Zijin Copper Doo*](https://ioc.tfbor.bg.ac.rs/?p=2290) · [4] Evropska komisija (2024), [*EU and Serbia sign strategic partnership on sustainable raw materials, battery value chains and electric vehicles*](https://enlargement.ec.europa.eu/news/eu-and-serbia-sign-strategic-partnership-sustainable-raw-materials-battery-value-chains-and-electric-2024-07-19_en) · [5] Rio Tinto, [*Jadar project*](https://www.riotinto.com/en/operations/projects/jadar) · [6] Reuters (2025), [*Rio Tinto revising cost of Serbia lithium project*](https://www.mining.com/web/rio-tinto-revising-cost-of-serbia-lithium-project/)</sub>
+
+---
+
 ## Struktura repozitorijuma
 
 ```
