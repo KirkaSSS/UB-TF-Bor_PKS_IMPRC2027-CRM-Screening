@@ -26,6 +26,10 @@ Fosfori aktivirani jonima Cr³⁺ koji emituju širokopojasno u bliskoj infracrv
 
 > **Koliko domaćina koje model mašinskog učenja ocenjuje kao najpogodnije za širokopojasnu emisiju zapravo ne sadrži kritične sirovine (CRM)?**
 
+> [!NOTE]
+> **Šta su kritične sirovine (CRM)?**
+> CRM je skraćenica od engleskog *Critical Raw Materials*, kritične sirovine. To su sirovine koje Evropska unija smatra ekonomski važnim, a čije je snabdevanje rizično: vade se ili prerađuju uglavnom van EU, često u jednoj zemlji, i teško se zamenjuju. Spisak od 34 sirovine utvrđen je Uredbom (EU) 2024/1252, poznatom kao *Critical Raw Materials Act*. Na njemu su, na primer, retke zemlje, skandijum, galijum, germanijum, niobijum, litijum, magnezijum, fosfor i boksit. Spisak se revidira svake tri godine.
+
 Istraživanje je **u potpunosti zasnovano na podacima**. Nema iskopavanja, uzorkovanja, pogonskih ispitivanja ni laboratorijske sinteze. Analiziraju se javno objavljena predviđanja i Uredba EU o kritičnim sirovinama.
 
 <p align="center">
