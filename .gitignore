@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+DqBpredictor/
+final_prediction_with_uncertainty.xlsx
+crm_screening_oxides.csv
